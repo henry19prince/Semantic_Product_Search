@@ -1,0 +1,14 @@
+
+product_id,name,category,price,description,rating
+1,HP Pavilion 15,Laptop,55000,Powerful laptop for programming office work multitasking and students,4.5
+2,Dell Inspiron 14,Laptop,48000,Lightweight laptop for students business and everyday computing,4.3
+3,MacBook Air M3,Laptop,95000,Apple laptop for software development creative work and productivity,4.8
+4,Sony WH-CH720N,Headphones,8500,Wireless noise cancelling headphones for music calls and online meetings,4.6
+5,JBL Tune 760NC,Headphones,6500,Bluetooth headphones with noise cancellation and powerful bass,4.4
+6,Boat Rockerz 450,Headphones,1500,Affordable wireless headphones for music and daily use,4.2
+7,Nike Revolution 7,Shoes,3500,Comfortable running shoes for walking jogging and daily exercise,4.5
+8,Adidas Run Falcon,Shoes,4000,Lightweight sports shoes for running gym and everyday walking,4.4
+9,Samsung Galaxy S24,Mobile,65000,Smartphone with excellent camera performance and fast processor,4.7
+10,OnePlus Nord CE 4,Mobile,25000,Affordable smartphone with fast charging and smooth performance,4.4
+11,Logitech MX Master 3S,Accessories,9500,Ergonomic wireless mouse for office productivity and programming,4.8
+12,Keychron K2,Accessories,7500,Mechanical wireless keyboard for programmers and professional typing,4.6

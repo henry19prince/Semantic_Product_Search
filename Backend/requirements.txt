@@ -1,0 +1,7 @@
+
+google-genai
+chromadb
+streamlit
+pandas
+python-dotenv
+numpy
